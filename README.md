@@ -1,16 +1,18 @@
-# FIN-407 - Project
+# Prediciting agro-industry stock prices with ML
 
+This project was conducted as part of our participiation in the EPFL course Machine Learning in Finance (FIN-407). It investigates machine learning tehcniques to build predictions prices for american stocks within the agro-industrial sector. 
 
-This project investigates the potential for predicting the financial returns of stocks within the agro-industrial sector using machine learning techniques. The agro industry is influenced by a wide range of external and internal factors, and our goal is to capture this complexity through a multi-faceted modeling approach.
-
-We focus on three categories of predictive variables:
+The agro-industry being influenced by a wide range of internal and external factors, we focus on three categories of predictive variables:
 - **Meteorological data**, which reflect environmental conditions that directly affect agricultural output;
 - **Sentiment analysis derived from industry-related news**, capturing the market's perception and expectations;
 - **Firm-level characteristics turned into tradable long–short portfolios**, representing cross-sectional financial signals that capture a range of economic themes such as value, momentum, profitability, and investment behavior.
 
 By integrating these three dimensions, we aim to build predictive models that are not only data-rich but also context-aware.
 
-The project report can be found under Machine Learning Predicting Agri-Food Industry returns pdf
+Our analysis and results are gathered in the report (`report.pdf`).
+
+### Disclaimer
+Only partial data of our work has been uploaded in this repo. Full execution of the code and complete reproduction of our results is not guaranteed yet.
 
 ## Project Structure
 
@@ -76,6 +78,12 @@ FIN-407-Project/
 
 The model was trained twice (once using all available features, and once using only the most important features identified through regression analysis). However, the training code is provided only once, as the only differences between the two runs were the input data file name and the list of time-varying columns.
 
----
+## Authors
 
-**Contributors**: Christopher Soriano, Candice Busson, Marine De Rocquigny, Timothé Dard, and Cyprien Tordo
+Busson Candice,
+Dard Timothé,
+de Rocquigny Marine,
+Soriano Christopher,
+Tordo Cyprien.
+
+EPFL - Machine Learning in Finance, 2025
